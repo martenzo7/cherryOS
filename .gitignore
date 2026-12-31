@@ -1,2 +1,4 @@
-qemu-2.11.0.tar.xz
-/qemu-2.11.0.tar.xz
+build/objects/
+*.o
+*.elf
+*.img
