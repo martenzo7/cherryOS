@@ -1,6 +1,7 @@
 #include <kernel/uart.h>
 #include <common/stdio.h>
 #include <common/stdlib.h>
+#include <stdint.h>
 
 char getc(void) {
     return uart_getc();
@@ -15,6 +16,15 @@ void puts(const char * str) {
     for (i = 0; str[i] != '\0'; i ++)
         putc(str[i]);
 }
+
+void puthex(uint64_t n){
+  for (int shift=60; shift>=0;shift-=4) {
+    int digit = ;
+    putc()
+  }
+}
+
+
 
 void gets(char * buf, int buflen) {
     int i;

@@ -21,4 +21,12 @@ The first two commands compile boot.S and kernel.c into object code, respectivel
 To run the code in the VM, execute this command:
 `qemu-system-arm -m 1024 -M raspi2b -serial stdio -kernel cherryos.elf`
 
-
+# PART 03: Getting a shell(7 milestones)
+## 1. Exceptions
+  writing a puthex, the vector tablem VBAR_EL1 setup and a C handler that prints ESR/ELR/FAR
+## 2. Interrupts and timer
+## 3. Page allocator
+## 4. MMU
+## 5. Scheduler
+## 6. User mode and syscalls
+## 7. Loader, files and the shell
